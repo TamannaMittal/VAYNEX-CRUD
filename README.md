@@ -153,4 +153,5 @@ Through this project, I practised:
 - Using Git and GitHub for version control.
 
 ## Author
+
 Created as part of the UpStartInterns internship program.
