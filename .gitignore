@@ -1,0 +1,5 @@
+node_modules/
+vaynex.db
+vaynex.db-shm
+vaynex.db-wal
+.env
